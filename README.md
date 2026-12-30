@@ -1,4 +1,6 @@
 # tower-building-
+
+▶️ **[Play the WebGL demo](https://ahsan-rana007.github.io/tower-building-/)**
 3D arcade stacking game where players drop objects precisely to build the tallest tower. Features physics-based balancing, challenges and upgrades. Built on an older Unity version, so newer releases may show package resolution errors until it is updated.
 Perfect Tower
 
